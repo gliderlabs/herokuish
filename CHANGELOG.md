@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.11.29](https://github.com/gliderlabs/herokuish/compare/v0.11.28...v0.11.29) - 2026-12-02
+
+- #2084 @dependabot: chore(deps): bump sinatra from 4.2.1 to 4.2.2 in /buildpacks/buildpack-multi/tests/multi
+- #2085 @dependabot: chore(deps): bump sinatra from 4.2.1 to 4.2.2 in /buildpacks/buildpack-ruby/tests/ruby-sinatra
+- #2086 @dependabot: chore(deps-dev): bump heroku/heroku-buildpack-php from 301 to 303 in /buildpacks/buildpack-php/tests/php
+- #2087 @dependabot: chore(deps): bump rack from 3.2.8 to 3.2.9 in /buildpacks/buildpack-ruby/tests/ruby-sinatra
+- #2088 @dependabot: chore(deps): bump rack from 3.2.8 to 3.2.9 in /buildpacks/buildpack-multi/tests/multi
+- #2089 @dokku-bot: Update static to version v34
+- #2090 @dependabot: chore(deps-dev): bump test-unit from 3.7.8 to 3.7.9 in /buildpacks/buildpack-ruby/tests/ruby-sinatra
+- #2091 @dependabot: chore(deps): bump twig/twig from 3.30.0 to 3.31.1 in /buildpacks/buildpack-php/tests/php
+- #2092 @dependabot: chore(deps): bump puma from 8.1.2 to 8.1.3 in /buildpacks/buildpack-ruby/tests/ruby-sinatra
+- #2093 @dokku-bot: Update nodejs to version v381
+- #2094 @dokku-bot: Update clojure to version v102
+- #2095 @dokku-bot: Update python to version v364
+- #2096 @dokku-bot: Update scala to version v110
+- #2098 @josegonzalez: fix: link existing release pull request in error
+
 ## [0.11.28](https://github.com/gliderlabs/herokuish/compare/v0.11.27...v0.11.28) - 2026-11-19
 
 - #2074 @dependabot: chore(deps): bump monolog/monolog from 3.12.1 to 3.13.0 in /buildpacks/buildpack-php/tests/php
