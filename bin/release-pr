@@ -42,7 +42,7 @@ detect_remote() {
 
 main() {
   local DO_PUSH=false VERSION_ARG="" REMOTE=""
-  local arg OLD NEW SCRIPT_DIR TITLE body_file pr_url
+  local arg OLD NEW SCRIPT_DIR TITLE body_file pr_url existing_pr
 
   while [ $# -gt 0 ]; do
     case "$1" in
@@ -133,8 +133,10 @@ main() {
     exit 1
   }
 
-  if [ -n "$(gh pr list --repo "$REPO" --base "$RELEASE_BRANCH" --head "$BASE_BRANCH" --state open --json number --jq '.[].number' 2>/dev/null)" ]; then
-    echo " !    An open ${BASE_BRANCH} -> ${RELEASE_BRANCH} pull request already exists" >&2
+  existing_pr="$(gh pr list --repo "$REPO" --base "$RELEASE_BRANCH" --head "$BASE_BRANCH" --state open --json url --jq '.[].url' 2>/dev/null)"
+  if [ -n "$existing_pr" ]; then
+    echo " !    An open ${BASE_BRANCH} -> ${RELEASE_BRANCH} pull request already exists:" >&2
+    echo "          ${existing_pr}" >&2
     exit 1
   fi
 
