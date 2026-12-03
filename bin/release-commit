@@ -121,7 +121,7 @@ main() {
     NEW="${OLD%.*}.$((${OLD##*.} + 1))"
   fi
 
-  echo "$NEW" | grep -qE '^[0-9]+\.[0-9]+\.[0-9]+$' || {
+  [[ "$NEW" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || {
     echo " !    Invalid version: $NEW"
     exit 1
   }
@@ -130,7 +130,7 @@ main() {
     exit 1
   }
 
-  if git log --grep="^Release ${NEW}\$" --format='%H' | grep -q .; then
+  if [ -n "$(git log --grep="^Release ${NEW}\$" --format='%H')" ]; then
     echo " !    A 'Release ${NEW}' commit already exists" >&2
     exit 1
   fi
