@@ -23,7 +23,7 @@ RUN curl --location --silent https://github.com/gliderlabs/herokuish/releases/do
     | tar -xzC /bin
 ```
 
-Herokuish depends on Bash (4.0 or newer) and a handful of standard GNU utilties you probably have. It likely won't work on Busybox, though neither will any Heroku buildpacks.
+Herokuish depends on Bash (4.0 or newer) and a handful of standard GNU utilities you probably have. It likely won't work on Busybox, though neither will any Heroku buildpacks.
 
 ## Using herokuish
 
