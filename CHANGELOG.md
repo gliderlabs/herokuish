@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.11.30](https://github.com/gliderlabs/herokuish/compare/v0.11.29...v0.11.30) - 2026-12-18
+
+- #2100 @dependabot: chore(deps): bump slim/slim from 4.15.3 to 4.16.0 in /buildpacks/buildpack-php/tests/php
+- #2101 @dokku-bot: Update nodejs to version v382
+- #2102 @josegonzalez: fix: resolve new shellcheck warnings
+- #2103 @dependabot: chore(deps): bump puma from 8.1.3 to 8.1.4 in /buildpacks/buildpack-ruby/tests/ruby-sinatra
+- #2104 @dokku-bot: Update nodejs to version v383
+- #2105 @dependabot: chore(deps): bump slim/slim from 4.16.0 to 4.16.1 in /buildpacks/buildpack-php/tests/php
+- #2106 @dokku-bot: Update ruby to version v369
+- #2107 @dokku-bot: Update python to version v365
+- #2108 @dokku-bot: Update go to version v241
+- #2109 @dependabot: chore(deps-dev): bump test-unit from 3.7.9 to 3.8.0 in /buildpacks/buildpack-ruby/tests/ruby-sinatra
+- #2110 @dokku-bot: Update nodejs to version v384
+- #2111 @dependabot: chore(deps): bump slim/psr7 from 1.8.1 to 1.8.2 in /buildpacks/buildpack-php/tests/php
+- #2112 @dependabot: chore(deps): bump puma from 8.1.4 to 8.2.0 in /buildpacks/buildpack-ruby/tests/ruby-sinatra
+- #2113 @dokku-bot: Update python to version v366
+- #2114 @dokku-bot: Update ruby to version v370
+- #2115 @dokku-bot: Update nodejs to version v385
+- #2116 @dokku-bot: Update nodejs to version v386
+- #2117 @dokku-bot: Update php to version v304
+
 ## [0.11.29](https://github.com/gliderlabs/herokuish/compare/v0.11.28...v0.11.29) - 2026-12-02
 
 - #2084 @dependabot: chore(deps): bump sinatra from 4.2.1 to 4.2.2 in /buildpacks/buildpack-multi/tests/multi
