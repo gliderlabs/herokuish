@@ -227,7 +227,7 @@ buildpack-setup() {
   # $import_path is defined in outer scope
   # shellcheck disable=SC2154
   if [[ -d "$import_path" ]] && [[ -n "$(ls -A "$import_path")" ]]; then
-    rm -rf "$app_path" && cp -r "$import_path" "$app_path"
+    rm -rf "$app_path" && cp -R "$import_path" "$app_path"
   fi
 
   # Buildpack expectations
@@ -240,7 +240,7 @@ buildpack-setup() {
   export STACK="${STACK:-heroku-24}"
   # build_path defined in outer scope
   # shellcheck disable=SC2154
-  cp -r "$app_path/." "$build_path"
+  cp -R "$app_path/." "$build_path"
 
   # Prepare dropped privileges
   # unprivileged_user defined in outer scope
